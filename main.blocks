@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_forever" id="fQ-J],C?/Sn*($?E6mz7" x="0" y="0"><statement name="HANDLER"><block type="basic_show_icon" id="dw!5P8um)s,R;ofEc!)K"><field name="i">IconNames.Heart</field></block></statement></block></xml>
